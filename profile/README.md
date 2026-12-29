@@ -19,25 +19,37 @@
 
 ---
 
-### Hvad du får
+<h3 align="center">Hvad du får</h3>
 
-| | |
-|---|---|
-| **Hosting** | Push til GitHub, så er siden live på dit eget domæne. |
-| **Database** | PostgreSQL, der virker med bl.a. supabase-js, Drizzle og Prisma. Daglig backup. |
-| **Login og filer** | Login, buckets med adgangsregler og links, der udløber. |
-| **Functions og workers** | Job på faste tider eller via webhook. |
-| **AI-assistent** | Styr dine projekter fra en AI-assistent med MCP-understøttelse. |
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="33%"><b>Hosting</b><br><sub>Push til GitHub, så er siden live på dit eget domæne.</sub></td>
+    <td align="center" width="33%"><b>Database</b><br><sub>PostgreSQL, der virker med supabase-js, Drizzle og Prisma. Daglig backup.</sub></td>
+    <td align="center" width="33%"><b>Login og filer</b><br><sub>Login, buckets med adgangsregler og links, der udløber.</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Functions og workers</b><br><sub>Job på faste tider eller via webhook.</sub></td>
+    <td align="center"><b>AI-assistent</b><br><sub>Styr dine projekter fra en AI-assistent med MCP.</sub></td>
+    <td align="center"><b>Servere i EU</b><br><sub>Dansk support, ingen lock-in.</sub></td>
+  </tr>
+</table>
+</div>
 
-### Flyt hertil, og væk igen
+<h3 align="center">Flyt hertil, og væk igen</h3>
 
-- Flyt fra **Supabase** eller **Lovable Cloud**. En guide viser først, hvad der flyttes, og hvad der mangler. Flytningen er gratis.
-- Databasen, filerne og koden kan eksporteres og køres et andet sted.
+<p align="center">
+  Kommer du fra <b>Supabase</b> eller <b>Lovable Cloud</b>, viser en guide først, hvad der flyttes, og hvad der mangler.<br>
+  Flytningen er gratis, og databasen, filerne og koden kan altid eksporteres og køres et andet sted.
+</p>
 
-### Status
+<h3 align="center">Status</h3>
 
-Gazello Cloud åbner fra en venteliste. [Skriv dig op på gazello.cloud](https://gazello.cloud).
+<p align="center">
+  Gazello Cloud åbner fra en venteliste.<br><br>
+  <a href="https://gazello.cloud"><b>Skriv dig op på gazello.cloud →</b></a>
+</p>
 
----
+<br>
 
-<sub>Gazello Cloud staves med o, ikke "gazelle". Et produkt fra <a href="https://gazello.dk">Gazello ApS</a>, CVR 46814339, Danmark. Sikkerhed: <a href="mailto:abuse@gazello.dk">abuse@gazello.dk</a>.</sub>
+<p align="center"><sub>Gazello Cloud staves med o, ikke "gazelle". Et produkt fra <a href="https://gazello.dk">Gazello ApS</a>, CVR 46814339, Danmark.<br>Sikkerhed: <a href="mailto:abuse@gazello.dk">abuse@gazello.dk</a></sub></p>
