@@ -13,7 +13,6 @@
 
 <p align="center">
   <a href="https://gazello.cloud"><b>gazello.cloud</b></a> ·
-  <a href="https://gazello.cloud/brand">Om Gazello Cloud</a> ·
   <a href="https://gazello.dk">Gazello ApS</a>
 </p>
 
