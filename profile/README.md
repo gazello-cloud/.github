@@ -1,6 +1,8 @@
 <p align="center">
-  <a href="https://gazello.cloud"><img src="https://raw.githubusercontent.com/gazello-cloud/.github/main/profile/logo.svg" width="56" height="56" alt="Gazello Cloud"></a>
+  <a href="https://gazello.cloud"><img width="3024" height="512" alt="V6 – mørk med flammer, underlinje Gazello Cloud (1512 × 256)@2x" src="https://github.com/user-attachments/assets/632671bb-c855-4716-81e5-5a858b89af4c" /></a>
 </p>
+
+
 
 <h1 align="center">Gazello Cloud</h1>
 
